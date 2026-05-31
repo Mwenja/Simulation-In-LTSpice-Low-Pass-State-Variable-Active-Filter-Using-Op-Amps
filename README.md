@@ -1,2 +1,4 @@
-# Simulation-In-LTSpice-Low-Pass-State-Variable-Active-Filter-Using-Op-Amps
-LTSpice Simulation Of A Low Pass State Variable Active Filter Using Three OpAmps- LM741
+To Simulate in a Browser :Open the .asc file
+in this repo,click Raw,copy -the text,and paste it into an online
+SPICE simulator like CircuitJS.
+
